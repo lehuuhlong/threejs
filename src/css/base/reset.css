@@ -1,0 +1,13 @@
+/* CSS Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base body styles */
+body {
+  background: #1a1a1a;
+  color: white;
+  overflow: hidden;
+}

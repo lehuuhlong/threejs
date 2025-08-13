@@ -1,0 +1,64 @@
+/* Responsive Design */
+@media (max-width: 768px) {
+  .title {
+    font-size: 2.5rem;
+    top: 30px;
+    left: 30px;
+  }
+
+  .manifesto {
+    top: 30px;
+    right: 30px;
+    font-size: 0.8rem;
+    max-width: 200px;
+  }
+
+  .copyright {
+    bottom: 30px;
+    left: 30px;
+    font-size: 0.7rem;
+  }
+
+  .scroll-hint {
+    bottom: 30px;
+    font-size: 0.8rem;
+  }
+
+  .sound-control {
+    bottom: 30px;
+    right: 30px;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 2rem;
+    top: 20px;
+    left: 20px;
+  }
+
+  .manifesto {
+    top: 20px;
+    right: 20px;
+    font-size: 0.7rem;
+  }
+
+  .copyright {
+    bottom: 80px;
+    left: 20px;
+    font-size: 0.6rem;
+  }
+
+  .scroll-hint {
+    bottom: 50px;
+    font-size: 0.7rem;
+  }
+
+  .sound-control {
+    bottom: 20px;
+    right: 20px;
+    font-size: 0.7rem;
+    padding: 6px 10px;
+  }
+}

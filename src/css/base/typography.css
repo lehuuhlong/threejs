@@ -1,0 +1,31 @@
+/* Typography */
+body {
+  font-family: 'Courier New', monospace;
+}
+
+.title {
+  font-size: 4rem;
+  font-weight: bold;
+  letter-spacing: 4px;
+}
+
+.manifesto {
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.copyright {
+  font-size: 0.8rem;
+}
+
+.scroll-hint {
+  font-size: 0.9rem;
+}
+
+.sound-control {
+  font-size: 0.9rem;
+}
+
+#loading {
+  font-size: 1.2rem;
+}
